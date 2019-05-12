@@ -1,1 +1,1 @@
-![Diagrama de Caso de uso e-service Drogaria](https://github.com/marinAmaro/e-services/blob/master/casosDeUso/CasoDeUsoDrogariaFoto.png)
+![Diagrama de Caso de uso e-service Drogaria](https://github.com/marinAmaro/e-services/blob/master/DiagramaDeCasosDeUsoVeterinarioADomicilio.png)
