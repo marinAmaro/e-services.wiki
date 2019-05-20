@@ -1,1 +1,0 @@
-![Diagrama De Sequência Cadastro De Veterinário ](https://github.com/marinAmaro/e-services/blob/master/CadastroVeterinario_16_05.jpg)
