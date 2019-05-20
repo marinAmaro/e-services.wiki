@@ -1,1 +1,0 @@
-![Diagrama De Sequência Cadastro De Cliente ](https://github.com/marinAmaro/e-services/blob/master/Diagramas%20de%20Sequencia/Afilia%C3%A7%C3%A3o%20Cliente.jpg)
