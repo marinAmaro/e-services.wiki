@@ -1,1 +1,0 @@
-![Diagrama De Sequência Afiliação de Veterinário ](https://github.com/marinAmaro/e-services/blob/master/Diagramas%20de%20Sequencia/Afilia%C3%A7%C3%A3o%20Veterin%C3%A1rio.jpg)
